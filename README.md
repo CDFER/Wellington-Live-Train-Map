@@ -46,7 +46,7 @@ For the Auckland version I followed the esp32 application schematic for decoupli
 ## PCB Design
 
 - Designed in **KiCad V9.0** using [my JLCPCB KiCad Library](https://github.com/CDFER/jlcpcb-kicad-library)
-- **View Online:** [Interactive PCB Layout (Kicanvas)](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FCDFER%2FAuckland-LED-Train-Map%2Ftree%2Fmain%2FPCB)
+- **View Online:** [Interactive PCB Layout (Kicanvas)](https://kicanvas.org/?github=https%3A%2F%2Fgithub.com%2FCDFER%2FWellington-Live-Train-Map%2Ftree%2Fmain%2FPCB)
 - **Source Files:** `/PCB` directory
 
 ![Schematic](Images/Schematic.avif)

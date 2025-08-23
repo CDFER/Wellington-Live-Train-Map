@@ -6,7 +6,7 @@
 	(paper "A4")
 	(title_block
 		(title "Wellington Live Train Map")
-		(date "2025-08-19")
+		(date "2025-08-23")
 		(rev "1.0.0")
 		(company "Kea Studios")
 		(comment 1 "©Chris Dirks")
@@ -11409,13 +11409,13 @@
 		(uuid "521b69d2-5489-4aa9-a9c2-634009fbc0ef")
 	)
 	(junction
-		(at 160.02 142.24)
+		(at 144.78 141.605)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "55cfa7c5-4263-43fb-992c-6bb490f9eca6")
 	)
 	(junction
-		(at 160.02 162.56)
+		(at 144.78 161.925)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5a006466-7405-4058-bf77-41938cc5aa44")
@@ -11439,7 +11439,7 @@
 		(uuid "73fb10f7-141c-470c-885c-67f98ca11b44")
 	)
 	(junction
-		(at 160.02 182.88)
+		(at 172.085 142.875)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "7a787735-939c-4b47-b8f5-90e7e4c98b76")
@@ -11553,6 +11553,12 @@
 		(uuid "f05fe435-f5a4-4d2b-bad9-ba565894e66e")
 	)
 	(junction
+		(at 172.085 161.925)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f9f09fa7-3de2-4275-b91a-f43df03a1745")
+	)
+	(junction
 		(at 259.08 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -11581,10 +11587,6 @@
 	(no_connect
 		(at 40.64 58.42)
 		(uuid "7b5691e7-dad0-4221-b4ee-9fabe39ecd1d")
-	)
-	(no_connect
-		(at 205.74 66.04)
-		(uuid "a7a05ad4-3ac9-4fa4-9af9-3124084ee657")
 	)
 	(no_connect
 		(at 251.46 73.66)
@@ -11624,7 +11626,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 142.24) (xy 160.02 142.24)
+			(xy 142.24 141.605) (xy 144.78 141.605)
 		)
 		(stroke
 			(width 0)
@@ -11844,7 +11846,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 162.56) (xy 160.02 162.56)
+			(xy 142.24 161.925) (xy 144.78 161.925)
 		)
 		(stroke
 			(width 0)
@@ -12034,6 +12036,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.085 161.925) (xy 161.925 161.925)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7cc6945d-b499-43d7-a10c-4543df5216b1")
+	)
+	(wire
+		(pts
 			(xy 218.44 17.78) (xy 218.44 30.48)
 		)
 		(stroke
@@ -12174,7 +12186,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 182.88) (xy 160.02 182.88)
+			(xy 174.625 142.875) (xy 172.085 142.875)
 		)
 		(stroke
 			(width 0)
@@ -12214,7 +12226,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 162.56) (xy 170.18 162.56)
+			(xy 144.78 161.925) (xy 154.94 161.925)
 		)
 		(stroke
 			(width 0)
@@ -12354,7 +12366,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 142.24) (xy 170.18 142.24)
+			(xy 144.78 141.605) (xy 154.94 141.605)
 		)
 		(stroke
 			(width 0)
@@ -12364,7 +12376,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 182.88) (xy 170.18 182.88)
+			(xy 172.085 142.875) (xy 161.925 142.875)
 		)
 		(stroke
 			(width 0)
@@ -12441,6 +12453,16 @@
 			(type default)
 		)
 		(uuid "e5a663c2-9a41-4dd7-bfaa-4f8b7ad48ccc")
+	)
+	(wire
+		(pts
+			(xy 174.625 161.925) (xy 172.085 161.925)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5e49c70-6cac-48e9-9759-aeb524f84ef7")
 	)
 	(wire
 		(pts
@@ -12852,7 +12874,17 @@
 		(uuid "0931902c-bde3-4509-a10b-89da204994aa")
 	)
 	(label "+BRIGHTNESS_BUTTON"
-		(at 157.48 162.56 180)
+		(at 205.74 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1d5a6fe7-68ad-4144-a11d-c31474fcffa8")
+	)
+	(label "+BRIGHTNESS_BUTTON"
+		(at 142.24 161.925 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -12962,7 +12994,7 @@
 		(uuid "655ade00-7dc3-45ae-8b97-7160e4093fe7")
 	)
 	(label "BOOT_IO9_BUTTON"
-		(at 157.48 142.24 180)
+		(at 142.24 141.605 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13021,16 +13053,6 @@
 		)
 		(uuid "b7798127-c5e5-4249-a599-98a2a7b13716")
 	)
-	(label "+BRIGHTNESS_BUTTON"
-		(at 205.74 40.64 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "bd9023b5-c5f6-4fa1-be49-e29a8d5225a0")
-	)
 	(label "D-"
 		(at 43.18 40.64 0)
 		(effects
@@ -13052,12 +13074,12 @@
 		(uuid "d3ede5ea-a757-43a6-8d08-02896fc5e7d9")
 	)
 	(label "-BRIGHTNESS_BUTTON"
-		(at 157.48 182.88 180)
+		(at 174.625 142.875 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "d68c8010-7a8e-4e69-9264-f31efbeb3639")
 	)
@@ -13070,6 +13092,16 @@
 			(justify right bottom)
 		)
 		(uuid "d8561e7e-4f1f-48f4-bb00-69c195eb103c")
+	)
+	(label "MODE_BUTTON"
+		(at 205.74 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "df86e050-ef69-46ea-943d-24d373a5fcbe")
 	)
 	(label "WIFI_LED"
 		(at 251.46 48.26 0)
@@ -13150,6 +13182,16 @@
 			(justify right bottom)
 		)
 		(uuid "f7b5cb65-bde7-45cb-a581-e497f042728b")
+	)
+	(label "MODE_BUTTON"
+		(at 174.625 161.925 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "fe49f7b5-cd4c-47c3-af7f-7059c48ce8de")
 	)
 	(global_label "LED_DATA_5V"
 		(shape input)
@@ -13731,7 +13773,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 149.86 0)
+		(at 144.78 149.225 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -13740,7 +13782,7 @@
 		(fields_autoplaced yes)
 		(uuid "01f562c8-3ab0-4326-93fa-3bc8e24ef948")
 		(property "Reference" "#PWR0354"
-			(at 160.02 156.21 0)
+			(at 144.78 155.575 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13749,7 +13791,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 153.9931 0)
+			(at 144.78 153.3581 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13757,7 +13799,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 149.86 0)
+			(at 144.78 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13766,7 +13808,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 149.86 0)
+			(at 144.78 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -13775,7 +13817,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 149.86 0)
+			(at 144.78 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15059,7 +15101,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf")
-		(at 165.1 165.1 0)
+		(at 149.86 164.465 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -15068,7 +15110,7 @@
 		(fields_autoplaced yes)
 		(uuid "0a45fb9b-cbce-4bfe-b271-77bbfe97da26")
 		(property "Reference" "S2"
-			(at 165.1 156.7589 0)
+			(at 149.86 156.1239 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15076,7 +15118,7 @@
 			)
 		)
 		(property "Value" "Tactile Button, 160gf"
-			(at 165.1 158.8051 0)
+			(at 149.86 158.1701 0)
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -15084,7 +15126,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2"
-			(at 165.1 175.26 0)
+			(at 149.86 174.625 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15094,7 +15136,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
-			(at 162.814 164.973 0)
+			(at 147.574 164.338 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15104,7 +15146,7 @@
 			)
 		)
 		(property "Description" "None Without 50mA 5.1mm 100000 Times 160gf 12V 5.1mm 1.5mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15113,7 +15155,7 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15122,7 +15164,7 @@
 			)
 		)
 		(property "Stock" "371396"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15131,7 +15173,7 @@
 			)
 		)
 		(property "Price" "0.025USD"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15140,7 +15182,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15149,7 +15191,7 @@
 			)
 		)
 		(property "Minimum Qty" "10"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15158,7 +15200,7 @@
 			)
 		)
 		(property "Attrition Qty" "5"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15167,7 +15209,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15176,7 +15218,7 @@
 			)
 		)
 		(property "Category" "Switches,Tactile Switches"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15185,7 +15227,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connectivity"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15194,7 +15236,7 @@
 			)
 		)
 		(property "Part" "TS-1187A-B-A-B"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15203,7 +15245,7 @@
 			)
 		)
 		(property "Switch Length" "5.1mm"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15212,7 +15254,7 @@
 			)
 		)
 		(property "Voltage Rating (Dc)" "12V"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15221,7 +15263,7 @@
 			)
 		)
 		(property "With Lamp" "No"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15230,7 +15272,7 @@
 			)
 		)
 		(property "Operating Force" "160gf"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15239,7 +15281,7 @@
 			)
 		)
 		(property "Actuator/Cap Color" "Golden"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15248,7 +15290,7 @@
 			)
 		)
 		(property "Mechanical Life" "100000 Times"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15257,7 +15299,7 @@
 			)
 		)
 		(property "Strike Gundam" "NO"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15266,7 +15308,7 @@
 			)
 		)
 		(property "Circuit" "SPST"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15275,7 +15317,7 @@
 			)
 		)
 		(property "Switch Height" "1.5mm"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15284,7 +15326,7 @@
 			)
 		)
 		(property "Actuator Style" "Round Button"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15293,7 +15335,7 @@
 			)
 		)
 		(property "Switch Width" "5.1mm"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15302,7 +15344,7 @@
 			)
 		)
 		(property "Contact Current" "50mA"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15311,7 +15353,7 @@
 			)
 		)
 		(property "Operating Temperature" "-30°C~+85°C"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15320,7 +15362,7 @@
 			)
 		)
 		(property "Mounting Style" "Brick nogging"
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15329,7 +15371,7 @@
 			)
 		)
 		(property "PartID" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15337,7 +15379,7 @@
 			)
 		)
 		(property "Circuits" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15346,7 +15388,7 @@
 			)
 		)
 		(property "Current Rating" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15355,7 +15397,7 @@
 			)
 		)
 		(property "DC Resistance" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15364,7 +15406,7 @@
 			)
 		)
 		(property "Impedance @ Frequency" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15373,7 +15415,7 @@
 			)
 		)
 		(property "Dropout Voltage" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15382,7 +15424,7 @@
 			)
 		)
 		(property "Equivalent Series Resistance(ESR)" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15391,7 +15433,7 @@
 			)
 		)
 		(property "Feature" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15400,7 +15442,7 @@
 			)
 		)
 		(property "Forward Voltage (Vf@If)" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15409,7 +15451,7 @@
 			)
 		)
 		(property "Maximum Input Voltage" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15418,7 +15460,7 @@
 			)
 		)
 		(property "Number Of Outputs" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15427,7 +15469,7 @@
 			)
 		)
 		(property "Output Current" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15436,7 +15478,7 @@
 			)
 		)
 		(property "Output Polarity" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15445,7 +15487,7 @@
 			)
 		)
 		(property "Output Type" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15454,7 +15496,7 @@
 			)
 		)
 		(property "Output Voltage" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15463,7 +15505,7 @@
 			)
 		)
 		(property "Rated Voltage" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15472,7 +15514,7 @@
 			)
 		)
 		(property "Rectified Current" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15481,7 +15523,7 @@
 			)
 		)
 		(property "Reverse Leakage Current (Ir)" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15490,7 +15532,7 @@
 			)
 		)
 		(property "Reverse Voltage (Vr)" ""
-			(at 165.1 165.1 0)
+			(at 149.86 164.465 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16698,7 +16740,7 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf")
-		(at 165.1 144.78 0)
+		(at 149.86 144.145 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16707,7 +16749,7 @@
 		(fields_autoplaced yes)
 		(uuid "2e6ffe50-b854-4e3d-8012-107005f49400")
 		(property "Reference" "S1"
-			(at 165.1 136.4389 0)
+			(at 149.86 135.8039 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16715,7 +16757,7 @@
 			)
 		)
 		(property "Value" "Tactile Button, 160gf"
-			(at 165.1 138.4851 0)
+			(at 149.86 137.8501 0)
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -16723,7 +16765,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2"
-			(at 165.1 154.94 0)
+			(at 149.86 154.305 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16733,7 +16775,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
-			(at 162.814 144.653 0)
+			(at 147.574 144.018 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16743,7 +16785,7 @@
 			)
 		)
 		(property "Description" "None Without 50mA 5.1mm 100000 Times 160gf 12V 5.1mm 1.5mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16752,7 +16794,7 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16761,7 +16803,7 @@
 			)
 		)
 		(property "Stock" "371396"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16770,7 +16812,7 @@
 			)
 		)
 		(property "Price" "0.025USD"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16779,7 +16821,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16788,7 +16830,7 @@
 			)
 		)
 		(property "Minimum Qty" "10"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16797,7 +16839,7 @@
 			)
 		)
 		(property "Attrition Qty" "5"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16806,7 +16848,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16815,7 +16857,7 @@
 			)
 		)
 		(property "Category" "Switches,Tactile Switches"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16824,7 +16866,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connectivity"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16833,7 +16875,7 @@
 			)
 		)
 		(property "Part" "TS-1187A-B-A-B"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16842,7 +16884,7 @@
 			)
 		)
 		(property "Switch Length" "5.1mm"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16851,7 +16893,7 @@
 			)
 		)
 		(property "Voltage Rating (Dc)" "12V"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16860,7 +16902,7 @@
 			)
 		)
 		(property "With Lamp" "No"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16869,7 +16911,7 @@
 			)
 		)
 		(property "Operating Force" "160gf"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16878,7 +16920,7 @@
 			)
 		)
 		(property "Actuator/Cap Color" "Golden"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16887,7 +16929,7 @@
 			)
 		)
 		(property "Mechanical Life" "100000 Times"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16896,7 +16938,7 @@
 			)
 		)
 		(property "Strike Gundam" "NO"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16905,7 +16947,7 @@
 			)
 		)
 		(property "Circuit" "SPST"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16914,7 +16956,7 @@
 			)
 		)
 		(property "Switch Height" "1.5mm"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16923,7 +16965,7 @@
 			)
 		)
 		(property "Actuator Style" "Round Button"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16932,7 +16974,7 @@
 			)
 		)
 		(property "Switch Width" "5.1mm"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16941,7 +16983,7 @@
 			)
 		)
 		(property "Contact Current" "50mA"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16950,7 +16992,7 @@
 			)
 		)
 		(property "Operating Temperature" "-30°C~+85°C"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16959,7 +17001,7 @@
 			)
 		)
 		(property "Mounting Style" "Brick nogging"
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16968,7 +17010,7 @@
 			)
 		)
 		(property "PartID" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16976,7 +17018,7 @@
 			)
 		)
 		(property "Circuits" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16985,7 +17027,7 @@
 			)
 		)
 		(property "Current Rating" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16994,7 +17036,7 @@
 			)
 		)
 		(property "DC Resistance" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17003,7 +17045,7 @@
 			)
 		)
 		(property "Impedance @ Frequency" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17012,7 +17054,7 @@
 			)
 		)
 		(property "Dropout Voltage" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17021,7 +17063,7 @@
 			)
 		)
 		(property "Equivalent Series Resistance(ESR)" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17030,7 +17072,7 @@
 			)
 		)
 		(property "Feature" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17039,7 +17081,7 @@
 			)
 		)
 		(property "Forward Voltage (Vf@If)" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17048,7 +17090,7 @@
 			)
 		)
 		(property "Maximum Input Voltage" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17057,7 +17099,7 @@
 			)
 		)
 		(property "Number Of Outputs" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17066,7 +17108,7 @@
 			)
 		)
 		(property "Output Current" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17075,7 +17117,7 @@
 			)
 		)
 		(property "Output Polarity" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17084,7 +17126,7 @@
 			)
 		)
 		(property "Output Type" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17093,7 +17135,7 @@
 			)
 		)
 		(property "Output Voltage" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17102,7 +17144,7 @@
 			)
 		)
 		(property "Rated Voltage" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17111,7 +17153,7 @@
 			)
 		)
 		(property "Rectified Current" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17120,7 +17162,7 @@
 			)
 		)
 		(property "Reverse Leakage Current (Ir)" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17129,7 +17171,7 @@
 			)
 		)
 		(property "Reverse Voltage (Vr)" ""
-			(at 165.1 144.78 0)
+			(at 149.86 144.145 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19910,7 +19952,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 170.18 0)
+		(at 154.94 169.545 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -19919,7 +19961,7 @@
 		(fields_autoplaced yes)
 		(uuid "493443df-e5b7-4f8e-b889-ffea5df6ab82")
 		(property "Reference" "#PWR0357"
-			(at 170.18 176.53 0)
+			(at 154.94 175.895 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19928,7 +19970,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 174.3131 0)
+			(at 154.94 173.6781 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19936,7 +19978,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 170.18 0)
+			(at 154.94 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19945,7 +19987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 170.18 0)
+			(at 154.94 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -19954,7 +19996,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 170.18 0)
+			(at 154.94 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24832,7 +24874,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 190.5 0)
+		(at 161.925 150.495 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -24841,7 +24884,7 @@
 		(fields_autoplaced yes)
 		(uuid "737a3469-a330-4dff-9779-dd725489d725")
 		(property "Reference" "#PWR0381"
-			(at 170.18 196.85 0)
+			(at 161.925 156.845 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24850,7 +24893,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 194.6331 0)
+			(at 161.925 154.6281 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24858,7 +24901,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 190.5 0)
+			(at 161.925 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24867,7 +24910,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 190.5 0)
+			(at 161.925 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -24876,7 +24919,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 190.5 0)
+			(at 161.925 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25030,7 +25073,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 170.18 0)
+		(at 144.78 169.545 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -25039,7 +25082,7 @@
 		(fields_autoplaced yes)
 		(uuid "7bbe94fb-039e-4752-b785-97ddfb2d586b")
 		(property "Reference" "#PWR0356"
-			(at 160.02 176.53 0)
+			(at 144.78 175.895 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25048,7 +25091,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 174.3131 0)
+			(at 144.78 173.6781 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25056,7 +25099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 170.18 0)
+			(at 144.78 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25065,7 +25108,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 170.18 0)
+			(at 144.78 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -25074,7 +25117,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 170.18 0)
+			(at 144.78 169.545 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26904,7 +26947,8 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 190.5 0)
+		(at 172.085 150.495 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -26913,7 +26957,7 @@
 		(fields_autoplaced yes)
 		(uuid "90ab4f4a-35a5-40f8-830e-2277679d5346")
 		(property "Reference" "#PWR0380"
-			(at 160.02 196.85 0)
+			(at 172.085 156.845 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26922,7 +26966,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 160.02 194.6331 0)
+			(at 172.085 154.6281 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26930,7 +26974,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 190.5 0)
+			(at 172.085 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26939,7 +26983,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 190.5 0)
+			(at 172.085 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -26948,7 +26992,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 190.5 0)
+			(at 172.085 150.495 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -28874,6 +28918,469 @@
 			(project "Wellington-Live-Train-Map"
 				(path "/ab288f7d-a01b-40d1-8b79-fa22fb371f45"
 					(reference "#PWR06")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf")
+		(at 167.005 164.465 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a38edb81-9021-4540-beef-83f24d269351")
+		(property "Reference" "S4"
+			(at 167.005 156.1239 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Tactile Button, 160gf"
+			(at 167.005 158.1701 0)
+			(effects
+				(font
+					(size 0.8 0.8)
+				)
+			)
+		)
+		(property "Footprint" "PCM_JLCPCB:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2"
+			(at 167.005 174.625 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
+			(at 169.291 164.338 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+				(hide yes)
+			)
+		)
+		(property "Description" "None Without 50mA 5.1mm 100000 Times 160gf 12V 5.1mm 1.5mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C318884"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock" "371396"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price" "0.025USD"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Process" "SMT"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Minimum Qty" "10"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Attrition Qty" "5"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Class" "Basic Component"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Category" "Switches,Tactile Switches"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Manufacturer" "XKB Connectivity"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Part" "TS-1187A-B-A-B"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Switch Length" "5.1mm"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Voltage Rating (Dc)" "12V"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "With Lamp" "No"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Force" "160gf"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Actuator/Cap Color" "Golden"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mechanical Life" "100000 Times"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Strike Gundam" "NO"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Circuit" "SPST"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Switch Height" "1.5mm"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Actuator Style" "Round Button"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Switch Width" "5.1mm"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Contact Current" "50mA"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Operating Temperature" "-30°C~+85°C"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Mounting Style" "Brick nogging"
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "PartID" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Circuits" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Current Rating" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "DC Resistance" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Impedance @ Frequency" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Dropout Voltage" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Equivalent Series Resistance(ESR)" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Feature" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Forward Voltage (Vf@If)" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Maximum Input Voltage" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Number Of Outputs" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Current" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Polarity" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Type" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Output Voltage" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rated Voltage" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Rectified Current" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Leakage Current (Ir)" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Reverse Voltage (Vr)" ""
+			(at 167.005 164.465 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "3"
+			(uuid "5ad063b8-7205-49f9-b1d6-07decd68faa3")
+		)
+		(pin "1"
+			(uuid "78e140c9-6541-43fe-8837-9341fcfd0b2f")
+		)
+		(pin "4"
+			(uuid "fd740557-ec56-4391-b8fe-2dd2598e4369")
+		)
+		(pin "2"
+			(uuid "f6f89ae4-c438-4e2f-b2c1-b6214e00c6d3")
+		)
+		(instances
+			(project "Wellington-Live-Train-Map"
+				(path "/ab288f7d-a01b-40d1-8b79-fa22fb371f45"
+					(reference "S4")
 					(unit 1)
 				)
 			)
@@ -37930,6 +38437,73 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 172.085 169.545 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e4d687b7-1b01-4120-b43e-df4b408a2f4a")
+		(property "Reference" "#PWR031"
+			(at 172.085 175.895 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.085 173.6781 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.085 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.085 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.085 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "2a72e319-6ddf-47cb-9f44-befded562018")
+		)
+		(instances
+			(project "Wellington-Live-Train-Map"
+				(path "/ab288f7d-a01b-40d1-8b79-fa22fb371f45"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3V3")
 		(at 236.22 127 0)
 		(unit 1)
@@ -38973,7 +39547,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 170.18 149.86 0)
+		(at 154.94 149.225 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -38982,7 +39556,7 @@
 		(fields_autoplaced yes)
 		(uuid "ebe6271b-1661-496a-b0a5-b38f834314e4")
 		(property "Reference" "#PWR0355"
-			(at 170.18 156.21 0)
+			(at 154.94 155.575 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38991,7 +39565,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 153.9931 0)
+			(at 154.94 153.3581 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -38999,7 +39573,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 170.18 149.86 0)
+			(at 154.94 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39008,7 +39582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 170.18 149.86 0)
+			(at 154.94 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39017,7 +39591,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 149.86 0)
+			(at 154.94 149.225 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -39370,6 +39944,73 @@
 			(project "Auckland-LED-Train-Map"
 				(path "/ab288f7d-a01b-40d1-8b79-fa22fb371f45"
 					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 161.925 169.545 0)
+		(mirror y)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ef87f90a-c848-4509-a1c8-40f7f350a340")
+		(property "Reference" "#PWR051"
+			(at 161.925 175.895 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 161.925 173.6781 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 161.925 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 161.925 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 161.925 169.545 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "8d0dc397-e813-4b86-9ca4-ed75bd3bb5dd")
+		)
+		(instances
+			(project "Wellington-Live-Train-Map"
+				(path "/ab288f7d-a01b-40d1-8b79-fa22fb371f45"
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -40158,7 +40799,8 @@
 	)
 	(symbol
 		(lib_id "PCM_JLCPCB-Connectors_Buttons:Tactile Button, 160gf")
-		(at 165.1 185.42 0)
+		(at 167.005 145.415 0)
+		(mirror y)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -40167,7 +40809,7 @@
 		(fields_autoplaced yes)
 		(uuid "f43177a7-a08f-4685-ac3c-0ce4cd42cf74")
 		(property "Reference" "S3"
-			(at 165.1 177.0789 0)
+			(at 167.005 137.0739 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40175,7 +40817,7 @@
 			)
 		)
 		(property "Value" "Tactile Button, 160gf"
-			(at 165.1 179.1251 0)
+			(at 167.005 139.1201 0)
 			(effects
 				(font
 					(size 0.8 0.8)
@@ -40183,7 +40825,7 @@
 			)
 		)
 		(property "Footprint" "PCM_JLCPCB:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2"
-			(at 165.1 195.58 0)
+			(at 167.005 155.575 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40193,7 +40835,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.lcsc.com/datasheet/lcsc_datasheet_2304140030_XKB-Connection-TS-1187A-B-A-B_C318884.pdf"
-			(at 162.814 185.293 0)
+			(at 169.291 145.288 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40203,7 +40845,7 @@
 			)
 		)
 		(property "Description" "None Without 50mA 5.1mm 100000 Times 160gf 12V 5.1mm 1.5mm Round Button Standing paste SPST SMD Tactile Switches ROHS"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40212,7 +40854,7 @@
 			)
 		)
 		(property "LCSC" "C318884"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40221,7 +40863,7 @@
 			)
 		)
 		(property "Stock" "371396"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40230,7 +40872,7 @@
 			)
 		)
 		(property "Price" "0.025USD"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40239,7 +40881,7 @@
 			)
 		)
 		(property "Process" "SMT"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40248,7 +40890,7 @@
 			)
 		)
 		(property "Minimum Qty" "10"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40257,7 +40899,7 @@
 			)
 		)
 		(property "Attrition Qty" "5"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40266,7 +40908,7 @@
 			)
 		)
 		(property "Class" "Basic Component"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40275,7 +40917,7 @@
 			)
 		)
 		(property "Category" "Switches,Tactile Switches"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40284,7 +40926,7 @@
 			)
 		)
 		(property "Manufacturer" "XKB Connectivity"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40293,7 +40935,7 @@
 			)
 		)
 		(property "Part" "TS-1187A-B-A-B"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40302,7 +40944,7 @@
 			)
 		)
 		(property "Switch Length" "5.1mm"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40311,7 +40953,7 @@
 			)
 		)
 		(property "Voltage Rating (Dc)" "12V"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40320,7 +40962,7 @@
 			)
 		)
 		(property "With Lamp" "No"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40329,7 +40971,7 @@
 			)
 		)
 		(property "Operating Force" "160gf"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40338,7 +40980,7 @@
 			)
 		)
 		(property "Actuator/Cap Color" "Golden"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40347,7 +40989,7 @@
 			)
 		)
 		(property "Mechanical Life" "100000 Times"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40356,7 +40998,7 @@
 			)
 		)
 		(property "Strike Gundam" "NO"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40365,7 +41007,7 @@
 			)
 		)
 		(property "Circuit" "SPST"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40374,7 +41016,7 @@
 			)
 		)
 		(property "Switch Height" "1.5mm"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40383,7 +41025,7 @@
 			)
 		)
 		(property "Actuator Style" "Round Button"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40392,7 +41034,7 @@
 			)
 		)
 		(property "Switch Width" "5.1mm"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40401,7 +41043,7 @@
 			)
 		)
 		(property "Contact Current" "50mA"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40410,7 +41052,7 @@
 			)
 		)
 		(property "Operating Temperature" "-30°C~+85°C"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40419,7 +41061,7 @@
 			)
 		)
 		(property "Mounting Style" "Brick nogging"
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40428,7 +41070,7 @@
 			)
 		)
 		(property "PartID" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40436,7 +41078,7 @@
 			)
 		)
 		(property "Circuits" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40445,7 +41087,7 @@
 			)
 		)
 		(property "Current Rating" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40454,7 +41096,7 @@
 			)
 		)
 		(property "DC Resistance" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40463,7 +41105,7 @@
 			)
 		)
 		(property "Impedance @ Frequency" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40472,7 +41114,7 @@
 			)
 		)
 		(property "Dropout Voltage" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40481,7 +41123,7 @@
 			)
 		)
 		(property "Equivalent Series Resistance(ESR)" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40490,7 +41132,7 @@
 			)
 		)
 		(property "Feature" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40499,7 +41141,7 @@
 			)
 		)
 		(property "Forward Voltage (Vf@If)" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40508,7 +41150,7 @@
 			)
 		)
 		(property "Maximum Input Voltage" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40517,7 +41159,7 @@
 			)
 		)
 		(property "Number Of Outputs" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40526,7 +41168,7 @@
 			)
 		)
 		(property "Output Current" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40535,7 +41177,7 @@
 			)
 		)
 		(property "Output Polarity" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40544,7 +41186,7 @@
 			)
 		)
 		(property "Output Type" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40553,7 +41195,7 @@
 			)
 		)
 		(property "Output Voltage" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40562,7 +41204,7 @@
 			)
 		)
 		(property "Rated Voltage" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40571,7 +41213,7 @@
 			)
 		)
 		(property "Rectified Current" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40580,7 +41222,7 @@
 			)
 		)
 		(property "Reverse Leakage Current (Ir)" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -40589,7 +41231,7 @@
 			)
 		)
 		(property "Reverse Voltage (Vr)" ""
-			(at 165.1 185.42 0)
+			(at 167.005 145.415 0)
 			(effects
 				(font
 					(size 1.27 1.27)
