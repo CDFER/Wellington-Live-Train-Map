@@ -61,3 +61,8 @@ PCB/jlcpcb/
 *secrets*
 !*secrets-blank*
 *env*
+
+Inkscape Output
+*.3mf
+Serial-Numbers.csv
+*panel*
